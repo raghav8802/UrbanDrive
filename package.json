@@ -1,0 +1,14 @@
+{
+  "name": "urban-drive",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "start": "npm run start -w web",
+    "typecheck": "npm run typecheck -w web",
+    "test": "node --test packages/core/test/*.test.ts packages/db/test/*.test.ts"
+  }
+}

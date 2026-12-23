@@ -1,0 +1,2 @@
+{ "name": "@urban/db", "version": "1.0.0", "private": true, "type": "module", "exports": { ".": "./src/index.ts" },
+  "dependencies": { "@urban/core": "*", "pg": "^8.16.0", "@electric-sql/pglite": "^0.6.0" }, "devDependencies": { "@types/pg": "^8.15.0" } }
